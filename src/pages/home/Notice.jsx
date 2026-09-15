@@ -9,6 +9,7 @@ import {
   faChevronRight,
   faXmark
 } from "@fortawesome/free-solid-svg-icons";
+import { NavLink } from "react-router-dom";
 
 const notices = [
   {
@@ -119,10 +120,10 @@ export default function LatestNotice() {
               </div>
             </div>
 
-            <a href={notice.link} className="notice-link">
+            <NavLink to={notice.link} className="notice-link">
               Read More
               <FontAwesomeIcon icon={faChevronRight} />
-            </a>
+            </NavLink>
           </div>
         </div>
 

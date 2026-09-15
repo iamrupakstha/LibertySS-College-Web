@@ -26,9 +26,7 @@ import Gallery from './pages/gallery/Gallery';
 import Notices from './pages/notice/Notice';
 
 // Admin Components
-import AdminLogin from './pages/admin/AdminLogin';
-import AdminNotices from './components/AdminNotices';
-import ProtectedRoute from './components/ProtectedRoute';
+
 import Contact from './pages/contact/Contact';
 
 function App() {
@@ -80,24 +78,8 @@ function App() {
             {/* Contact */}
             <Route path='/contact' element={<Contact />} />
           </Route>
-
-          {/* Admin Routes - No Layout (Full page, no header/footer) */}
-          <Route path="/admin/login" element={<AdminLogin />} />
-          <Route 
-            path="/admin/notices" 
-            element={
-              <ProtectedRoute>
-                <AdminNotices />
-              </ProtectedRoute>
-            } 
-          />
           
-          {/* Redirect /admin to /admin/login */}
-          <Route path="/admin" element={<Navigate to="/admin/login" replace />} />
-          <Route path="/admin/" element={<Navigate to="/admin/login" replace />} />
           
-          {/* Redirect any other admin/* to /admin/login */}
-          <Route path="/admin/*" element={<Navigate to="/admin/login" replace />} />
         </Routes>
       </Router>
 

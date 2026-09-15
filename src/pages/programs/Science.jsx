@@ -103,6 +103,8 @@ const Science = () => {
 
   return (
     <div>
+      <PageTitle title="+2 Science" description="Explore our +2 Science program designed to cultivate future scientists and innovators with a focus on academic excellence, research, and real-world applications." />
+      
       <PageHeader title="Science" />
       <section className="program-section">
         <div className="program-container">

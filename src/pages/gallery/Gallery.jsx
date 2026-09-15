@@ -45,6 +45,7 @@ import scholarshipImg from '../../assets/facilities/scholarship.jpg';
 
 // Additional images
 import workshopImg from '../../assets/facilities/workshop.jpeg';
+import PageTitle from '../../components/PageTitle';
 
 const Gallery = () => {
   const [activeCategory, setActiveCategory] = useState('all');
@@ -263,6 +264,7 @@ const Gallery = () => {
   return (
     <>
       <PageHeader title="Gallery" />
+      <PageTitle title="Gallery" description="Explore our gallery showcasing the vibrant life at Liberty SS/College, including sports, classrooms, laboratories, events, and campus facilities." />
       <div className="gallery-page">
         {/* Gallery Header */}
         <div className="gallery-header">

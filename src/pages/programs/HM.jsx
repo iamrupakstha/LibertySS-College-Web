@@ -18,6 +18,7 @@ import {
 import PageHeader from '../../components/PageHeader';
 import hmImg from '../../assets/science/HM.jpg';
 import '../../styles/Program.css';
+import PageTitle from '../../components/PageTitle';
 
 const HM = () => {
   // Program data
@@ -117,7 +118,10 @@ const HM = () => {
 
   return (
     <div>
+      <PageTitle title="+2 Hotel Management (HM)" description="Explore our +2 Hotel Management program designed to cultivate future hospitality leaders with a focus on excellence, professionalism, and global industry standards." />
+      
       <PageHeader title="Hotel Management" />
+      
       <section className="program-section hm-program">
         <div className="program-container">
           {/* Hero Section */}

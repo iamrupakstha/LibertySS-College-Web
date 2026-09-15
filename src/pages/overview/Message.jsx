@@ -5,10 +5,12 @@ import principalImg  from '../../assets/tanka-bhattarai.png';
 import directorImg  from '../../assets/purna.png';
 
 import PageHeader from '../../components/PageHeader';
+import PageTitle from '../../components/PageTitle';
 const Message = () => {
   return (
     <div>
       <PageHeader title="Message" />
+      <PageTitle title="Message" description="Read inspiring messages from our Principal and Director, sharing their vision and commitment to excellence in education." />
 
       <section className='message'>
       {/* Principal message */}

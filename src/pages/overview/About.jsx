@@ -1,9 +1,10 @@
 import React from 'react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import libertyImage from '../../assets/liberty.avif';
+import libertyImage from '../../assets/college.jpeg';
 import './About.css';
 import { Timeline } from 'primereact/timeline';
 import PageHeader from '../../components/PageHeader';
+import PageTitle from '../../components/PageTitle';
 const About = () => {
 
   // timeline
@@ -17,6 +18,8 @@ const About = () => {
 
   return (
     <div>
+      <PageTitle title="About Us" description="Learn about Liberty SS/College, Birtamode." />
+      
       <PageHeader title="About Us"/>
       <section className='about'>
         <div className="about-content">

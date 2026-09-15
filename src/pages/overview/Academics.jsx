@@ -9,10 +9,12 @@ import { faAlarmClock, faUserGroup } from '@fortawesome/free-solid-svg-icons';
 
 import PageHeader from '../../components/PageHeader';
 import { NavLink } from 'react-router-dom';
+import PageTitle from '../../components/PageTitle';
 const Academics = () => {
   return (
     <div>
       <section className='academics'>
+        <PageTitle title="Academics" description="Explore our diverse +2 programs designed to cultivate future leaders, innovators, and hospitality experts." />
 
       <PageHeader title="Academics" />
 

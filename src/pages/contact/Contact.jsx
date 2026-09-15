@@ -21,6 +21,7 @@ import {
 import emailjs from '@emailjs/browser';
 import PageHeader from '../../components/PageHeader';
 import './Contact.css';
+import PageTitle from '../../components/PageTitle';
 
 const Contact = () => {
   const formRef = useRef();
@@ -130,6 +131,7 @@ const Contact = () => {
 
   return (
     <>
+    <PageTitle title="Contact Us" description="Get in touch with Liberty SS/College for inquiries, admissions, or any questions you may have. We're here to assist you." />
       <PageHeader title="Contact Us" />
       <div className="contact-page">
         <div className="contact-container">
