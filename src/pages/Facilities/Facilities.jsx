@@ -35,7 +35,6 @@ import libraryImg from '../../assets/facilities/library.jpg';
 import scholarshipImg from '../../assets/facilities/scholarship.jpg';
 import sportsImg from '../../assets/facilities/sports.jpg';
 
-import PageHeader from '../../components/PageHeader';
 import PageTitle from '../../components/PageTitle';
 
 const Facilities = () => {
@@ -152,8 +151,7 @@ const Facilities = () => {
   return (
     <>
     <PageTitle title="Facilities" description="Discover the world-class facilities at Liberty SS/College, designed to support your academic and personal growth." />
-    <PageHeader title='Facilities'/>
-    
+   
     <div className="facilities-page">
       
       {/* Facilities Grid */}

@@ -16,7 +16,6 @@ import {
   faMusic,
   faPersonRunning
 } from '@fortawesome/free-solid-svg-icons';
-import PageHeader from '../../components/PageHeader';
 import './Gallery.css';
 
 // Import images (using facilities images and additional gallery images)
@@ -263,7 +262,6 @@ const Gallery = () => {
 
   return (
     <>
-      <PageHeader title="Gallery" />
       <PageTitle title="Gallery" description="Explore our gallery showcasing the vibrant life at Liberty SS/College, including sports, classrooms, laboratories, events, and campus facilities." />
       <div className="gallery-page">
         {/* Gallery Header */}

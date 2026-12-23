@@ -15,8 +15,8 @@ import {
   faCogs,
   faAtom
 } from '@fortawesome/free-solid-svg-icons';
-import PageHeader from '../../components/PageHeader';
 import scienceImg from '../../assets/science/science1.png';
+import PageTitle from '../../components/PageTitle.jsx';
 import './Science.css';
 
 const Science = () => {
@@ -105,7 +105,7 @@ const Science = () => {
     <div>
       <PageTitle title="+2 Science" description="Explore our +2 Science program designed to cultivate future scientists and innovators with a focus on academic excellence, research, and real-world applications." />
       
-      <PageHeader title="Science" />
+      <PageTitle title="Science" />
       <section className="program-section">
         <div className="program-container">
           {/* Hero Section */}

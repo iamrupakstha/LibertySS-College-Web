@@ -22,8 +22,8 @@ import {
   faCalendarDay,
   faCalendar
 } from '@fortawesome/free-solid-svg-icons';
-import PageHeader from '../../components/PageHeader';
 import { getAllNotices } from '../../data/noticeData';
+import PageTitle from '../../components/PageTitle';
 import './Notice.css';
 
 const Notices = () => {
@@ -159,7 +159,7 @@ const Notices = () => {
   if (loading) {
     return (
       <>
-        <PageHeader title="Notices" />
+        <PageTitle title="Notices" />
         <div className="notices-loading">
           <div className="loading-spinner"></div>
           <p>Loading notices...</p>
@@ -170,7 +170,6 @@ const Notices = () => {
 
   return (
     <>
-      <PageHeader title="Notices" />
       <div className="notices-page">
         <div className="notices-container">
           {/* Search and Filter */}

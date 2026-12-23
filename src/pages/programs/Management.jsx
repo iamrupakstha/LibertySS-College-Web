@@ -14,7 +14,6 @@ import {
   faGlobe,
   faBullhorn
 } from '@fortawesome/free-solid-svg-icons';
-import PageHeader from '../../components/PageHeader';
 import managementImg from '../../assets/science/management.jpg';
 import './Management.css';
 import PageTitle from '../../components/PageTitle';
@@ -104,7 +103,7 @@ export const Management = () => {
   return (
     <div>
       <PageTitle title="+2 Management" description="Explore our +2 Management program designed to cultivate future business leaders and entrepreneurs with a focus on practical skills, critical thinking, and global business perspectives." />
-      <PageHeader title="Management" />
+      <PageTitle title="Management" />
       <section className="program-section management-program">
         <div className="program-container">
           {/* Hero Section */}

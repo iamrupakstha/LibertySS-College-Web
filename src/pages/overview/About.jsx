@@ -3,7 +3,6 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import libertyImage from '../../assets/college.jpeg';
 import './About.css';
 import { Timeline } from 'primereact/timeline';
-import PageHeader from '../../components/PageHeader';
 import PageTitle from '../../components/PageTitle';
 const About = () => {
 
@@ -20,7 +19,7 @@ const About = () => {
     <div>
       <PageTitle title="About Us" description="Learn about Liberty SS/College, Birtamode." />
       
-      <PageHeader title="About Us"/>
+      
       <section className='about'>
         <div className="about-content">
           <h2>About <span className='span-text'>Us</span></h2>

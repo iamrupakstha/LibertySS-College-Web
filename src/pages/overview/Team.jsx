@@ -11,7 +11,6 @@ import {
 } from '@fortawesome/free-solid-svg-icons';
 import './Team.css';
 import teamImage from '../../assets/team/team.jpg';
-import PageHeader from '../../components/PageHeader';
 
 const Team = () => {
   // Department data with members
@@ -194,7 +193,6 @@ const Team = () => {
 
   return (
     <div>
-      <PageHeader title="Our Team" />
       <section className="team">
         <div className="team-header">
           <h1>Meet Our Team</h1>
