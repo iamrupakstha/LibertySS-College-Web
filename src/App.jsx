@@ -50,7 +50,7 @@ function App() {
 
   return (
     <>
-      <Router basename="/LibertySS-College-Web">
+      <Router>
         <Routes>
           {/* Main Layout Routes (with header and footer) */}
           <Route element={<MainLayout />}>
