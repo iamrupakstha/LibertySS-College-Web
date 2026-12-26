@@ -33,7 +33,7 @@ const testimonials = [
     program: "+2 HM",
     batch: "Batch 2026",
     text: "The Hotel Management program gave me hands-on experience I could never have imagined. The internship opportunities were outstanding — I got placed in a 5-star property before even completing my course.",
-    image: reviewImage,
+    image: Nichal,
   },
   {
     id: 4,
